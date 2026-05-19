@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/44/44386.png">
+    <!-- Link para llamar imagenes en SVG Font Awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>Buscador Paises</title>      
+</head>
+<body>
+
+    <div id="contenedorTitulo"><h1 id="titulo">🌍 BUSCADOR DE PAISES</h1><button id="verFav">VER FAVORITOS</button></div>
+    <!-- Seccion de continentes -->
+    <div id="continentes">
+        <button class="botonContinente" id="America"><i class="fas fa-globe-americas"></i> América</button>
+        <button class="botonContinente" id="Europe"><i class="fas fa-globe-europe"></i> Europa</button>
+        <button class="botonContinente" id="Oceania"><i class="fas fa-globe-asia"></i> Oceanía</button>
+        <button class="botonContinente" id="Asia"><i class="fas fa-globe-asia"></i> Asia</button>
+        <button class="botonContinente" id="Africa"><i class="fas fa-globe-africa"></i> África</button>
+    </div>
+    <div class="contenedor">
+        <input type="text" id="pais" placeholder="Ingrese un pais...">
+        <button id="buscar">Buscar</button>
+    </div>
+    <div style="display: flex;" id="res-encontrados"><h2>RESULTADOS ENCONTRADOS:</h2><h2 id="contador"></h2></div>
+
+    <!-- Seccion paises -->
+    <div id="resultado">
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
